@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CADASTRO DE ALUNO</h1>
+    <form action="/aluno" method="post">
+        <p>NOME</p>
+        <input type="text" name="nome">
+        <select name="idresponsavel">
+            {% for responsavel in responsaveis %}
+            <option value="responsavel.get('idresponsavel')">{{responsavel.get('nome')}}</option>
+            {% endfor %}
+        </select>
+        <button type="submit">CADASTRAR</button>
+    </form>
+
+    
+</body>
+</html>
